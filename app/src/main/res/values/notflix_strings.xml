@@ -1,6 +1,6 @@
 <resources>
     <string name="notflix_hold_options">Hold for options</string>
-    <string name="notflix_brand" translatable="false">NOTFLIX</string>
+    <string name="notflix_brand" translatable="false">XALFLIX</string>
     <string name="notflix_appearance_nuvio" translatable="false">Nuvio</string>
     <string name="notflix_appearance_notflix" translatable="false">Notflix</string>
     <string name="notflix_appearance_title">Appearance · this profile and device</string>
