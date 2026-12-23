@@ -1,9 +1,9 @@
 
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Xalflix identity: custom X and A, original remaining letters. -->
+<!-- Xalflix identity: size adjustment test -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="88.6dp"
-    android:height="24dp"
+    android:width="84dp"
+    android:height="22.75dp"
     android:viewportWidth="738"
     android:viewportHeight="200">
 
